@@ -1,0 +1,10 @@
+{
+  "name": "promo-video",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render Reel out/reel.mp4",
+    "still": "remotion still Reel out/still.png"
+  }
+}
